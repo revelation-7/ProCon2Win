@@ -1,0 +1,2 @@
+#include "resource.h"
+IDI_PROCON2WIN ICON "procon2win.ico"

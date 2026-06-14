@@ -1,0 +1,6 @@
+{
+    "name": "procon2win",
+    "version": "1.0.0",
+    "description": "Nintendo Switch 2 Pro Controller to Windows virtual gamepad proxy",
+    "dependencies": ["libusb"]
+}

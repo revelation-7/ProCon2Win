@@ -1,0 +1,25 @@
+# Build output
+build/
+out/
+*.exe
+*.dll
+*.lib
+*.pdb
+*.ilk
+*.exp
+*.obj
+
+# IDE
+.vs/
+*.user
+*.vcxproj.user
+*.vcxproj.filters
+CMakeSettings.json
+
+# Runtime artifacts
+procon2win.ini
+assets/
+
+# OS
+Thumbs.db
+.DS_Store
