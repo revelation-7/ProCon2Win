@@ -19,6 +19,7 @@ CMakeSettings.json
 # Runtime artifacts
 procon2win.ini
 assets/
+release/
 
 # OS
 Thumbs.db
